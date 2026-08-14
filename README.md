@@ -1,4 +1,3 @@
-## Hi! I'm Kimaya! 👋
+## Hi! I'm Kimaya! <3
 
-👩🏻‍💻 Aspiring Computer Science Engineer sharing about my journey and learnings in tech <br>
-👩🏻‍🎓 Studying Computer Science at the School of Engineering and Applied Sciences, Ahmedabad University <br>
+OS : Ahmedabad University <br>Major : Computer Science & Engineering <br>Year : 2nd Year <br>Role : Student Developer <br>Focus : Software Development + UI/UX
