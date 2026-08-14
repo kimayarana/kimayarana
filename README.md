@@ -21,5 +21,5 @@ DESIGN
 EXPLORING
 ├── Data Structures & Algorithms
 ├── Full Stack Development
-├── Open Source
-└── Building things that actually work ```
+└── Open Source
+```
